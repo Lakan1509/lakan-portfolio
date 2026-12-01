@@ -1,9 +1,19 @@
 "use client";
 
 const projects = [
-
   {
     number: "01",
+    visual: "recommendations",
+    title: "MemberAI — Real-Time Recommendations & LLM Orchestration",
+    subtitle: "Personalization, Online Ranking & A/B Testing",
+    description:
+      "Two-stage movie recommendation service with PyTorch two-tower retrieval, FAISS candidate search, and XGBoost ranking. FastAPI serves deterministic A/B variants with deadline-aware LLM reranking, circuit-breaker fallback, and Prometheus metrics.",
+    tech: ["Python", "PyTorch", "FAISS", "XGBoost", "FastAPI", "Redis", "Prometheus"],
+    proof: "MovieLens 1M holdout NDCG@10: 0.1406 → 0.1863 vs. retrieval alone · 109.5 ms treatment p95 with simulated LLM tail spikes",
+    repo: "https://github.com/Lakan1509/MemberAI",
+  },
+  {
+    number: "02",
     visual: "rl",
     title: "Distributed LLM RL Post-Training & Rollout Platform",
     subtitle: "RLHF, GRPO & Distributed LLM Training Systems",
@@ -25,7 +35,7 @@ const projects = [
     repo: "https://github.com/Lakan1509/distributed-llm-rl-post-training-platform",
   },
   {
-    number: "02",
+    number: "03",
     visual: "cost",
     title: "LLM Inference Performance & Cost Modeling Platform",
     subtitle: "Inference Performance, Capacity & GPU Fleet Engineering",
@@ -45,7 +55,7 @@ const projects = [
     repo: "https://github.com/Lakan1509/llm-inference-performance-cost-modeling",
   },
   {
-    number: "03",
+    number: "04",
     visual: "agents",
     title: "Enterprise Multi-Agent AI Platform",
     subtitle: "Agentic AI, RAG, Evaluation & Observability",
@@ -65,7 +75,7 @@ const projects = [
     repo: "https://github.com/Lakan1509/enterprise-multi-agent-ai-platform",
   },
   {
-    number: "04",
+    number: "05",
     visual: "benchmark",
     title: "GPU-Accelerated LLM Inference Benchmark",
     subtitle: "LLM Inference & Performance Engineering",
@@ -83,7 +93,7 @@ const projects = [
     repo: "https://github.com/Lakan1509/gpu-llm-inference-benchmark",
   },
   {
-    number: "05",
+    number: "06",
     visual: "streaming",
     title: "Real-Time Fraud Detection Platform",
     subtitle: "Streaming ML & Model Evaluation",
@@ -102,7 +112,7 @@ const projects = [
     repo: "https://github.com/Lakan1509/real-time-fraud-detection-platform",
   },
   {
-    number: "06",
+    number: "07",
     visual: "integration",
     title: "Enterprise Reporting & Data Integration Platform",
     subtitle: ".NET Enterprise Backend & Data Workflows",
@@ -193,7 +203,7 @@ export default function Home() {
             <span>Years Engineering</span>
           </div>
           <div>
-            <strong>6</strong>
+            <strong>{projects.length}</strong>
             <span>Featured Systems</span>
           </div>
           <div>
@@ -228,6 +238,18 @@ export default function Home() {
               <p className="project-description">{project.description}</p>
 
               <div className={`project-visual project-visual-${project.visual}`}>
+                {project.visual === "recommendations" && (
+                  <div className="flow-row">
+                    <span>Two-Tower</span>
+                    <b>→</b>
+                    <span>FAISS</span>
+                    <b>→</b>
+                    <span>XGBoost</span>
+                    <b>→</b>
+                    <span>A/B Serving</span>
+                  </div>
+                )}
+
                 {project.visual === "rl" && (
                   <div className="flow-row">
                     <span>Prompts</span>
