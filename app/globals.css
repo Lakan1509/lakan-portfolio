@@ -1581,3 +1581,87 @@ footer {
     font-size: 15px;
   }
 }
+
+/* Full-bleed robotics hero */
+.hero.robotics-hero {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: max(620px, 89svh);
+  margin: 0;
+  padding: clamp(96px, 14vh, 164px) max(6vw, calc((100vw - 1380px) / 2)) clamp(78px, 11vh, 120px);
+  align-items: stretch;
+  text-align: left;
+  color: #fff8f5;
+  background:
+    linear-gradient(90deg, rgba(9, 4, 4, .92), rgba(9, 4, 4, .44) 48%, transparent 75%),
+    linear-gradient(0deg, #050505 0%, transparent 26%),
+    url("./robotics-hero.webp") center right / cover no-repeat,
+    #110908;
+}
+
+.robotics-hero-content {
+  max-width: 790px;
+}
+
+.robotics-hero-role {
+  margin: 0 0 22px;
+  color: #ffaaa0;
+  font: 700 clamp(.82rem, 1.4vw, 1.07rem) var(--font-geist-mono), monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.hero.robotics-hero h1 {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(3.35rem, 8.4vw, 8rem);
+  font-weight: 850;
+  line-height: .91;
+  letter-spacing: -.075em;
+  text-transform: uppercase;
+}
+
+.robotics-hero-summary {
+  max-width: 32rem;
+  margin: 26px 0 0;
+  color: #f6ded8;
+  font-size: clamp(1.06rem, 2vw, 1.38rem);
+  line-height: 1.45;
+}
+
+.robotics-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.robotics-hero-actions a {
+  min-height: 48px;
+  padding-inline: 22px;
+  border-radius: 7px;
+}
+
+.robotics-hero-actions .secondary-button { background: #150a0acc; }
+.robotics-hero-actions .secondary-button:hover { background: #461a1a; }
+.robotics-hero-actions a:focus-visible { outline: 2px solid #ff9e91; outline-offset: 4px; }
+.portfolio-proof.hero-proof { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+
+@media (max-width: 700px) {
+  .hero.robotics-hero {
+    min-height: min(730px, 89svh);
+    justify-content: flex-end;
+    padding: 130px 24px 65px;
+    background:
+      linear-gradient(0deg, #050505 1%, rgba(9, 4, 4, .88) 27%, rgba(9, 4, 4, .28) 76%),
+      url("./robotics-hero.webp") 70% center / cover no-repeat,
+      #110908;
+  }
+  .hero.robotics-hero h1 { font-size: clamp(2.65rem, 10vw, 4.4rem); }
+  .robotics-hero-role { margin-bottom: 15px; }
+  .robotics-hero-summary { margin-top: 19px; }
+}
+
+.portfolio-contact-links { display: flex; flex-wrap: wrap; gap: 16px; }
+.portfolio-contact-links a:hover, .portfolio-contact-links a:focus-visible { color: #ffaaa0; }

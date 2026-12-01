@@ -147,75 +147,33 @@ export default function Home() {
           <a href="#experience">Experience</a>
           <a href="#research">Research</a>
           <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
         </nav>
 
       </header>
 
-      <section className="hero" id="top">
-        <div className="hero-identity">
-          <div className="hero-kicker">
-            <span className="status-dot" />
-            AI/ML & SOFTWARE ENGINEER
-          </div>
-        </div>
-
-        <h1 className="hero-full-name">
-          LAKAN SINGH DEGAVATH
-        </h1>
-
-        <h2 className="hero-statement">
-          Building production AI systems that reason, retrieve, and scale.
-        </h2>
-
-        <p className="hero-copy hero-description">
-          Software and AI/ML Engineer building production-grade Generative AI,
-          LLM, RAG, agentic AI, RL post-training, inference performance,
-          distributed systems, and production ML infrastructure.
-        </p>
-
-        <div className="hero-actions">
-          <a className="primary-button" href="#projects">
-            View Featured Projects
-          </a>
-
-          <a
-            className="secondary-button"
-            href="https://github.com/Lakan1509"
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ↗
-          </a>
-
-          <a
-            className="secondary-button"
-            href="https://www.linkedin.com/in/lakan-singh-degavath-b88208165/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn ↗
-          </a>
-        </div>
-
-        <div className="hero-proof">
-          <div>
-            <strong>7+</strong>
-            <span>Years Engineering</span>
-          </div>
-          <div>
-            <strong>{projects.length}</strong>
-            <span>Featured Systems</span>
-          </div>
-          <div>
-            <strong>158+</strong>
-            <span>Automated Tests Across Featured Repos</span>
-          </div>
-          <div>
-            <strong>3.91</strong>
-            <span>Graduate GPA</span>
+      <section className="hero robotics-hero" id="top" aria-labelledby="portfolio-name">
+        <div className="robotics-hero-content">
+          <p className="robotics-hero-role">AI / ML Engineer</p>
+          <h1 id="portfolio-name">Lakan Singh<br />Degavath</h1>
+          <p className="robotics-hero-summary">
+            I build recommendation systems and LLM infrastructure.
+          </p>
+          <div className="robotics-hero-actions">
+            <a className="primary-button" href="#projects">Explore projects</a>
+            <a className="secondary-button" href="https://github.com/Lakan1509/MemberAI">
+              View MemberAI
+            </a>
           </div>
         </div>
       </section>
+
+      <div className="portfolio-proof hero-proof" aria-label="Portfolio at a glance">
+        <div><strong>7+</strong><span>Years Engineering</span></div>
+        <div><strong>{projects.length}</strong><span>Featured Systems</span></div>
+        <div><strong>158+</strong><span>Automated Tests Across Featured Repos</span></div>
+        <div><strong>3.91</strong><span>Graduate GPA</span></div>
+      </div>
 
       <section className="section" id="projects">
         <div className="section-heading">
@@ -649,8 +607,12 @@ export default function Home() {
         </div>
       </section>
 
-      <footer>
+      <footer id="contact">
         <span>© 2026 Lakan Singh Degavath</span>
+        <div className="portfolio-contact-links">
+          <a href="https://github.com/Lakan1509">GitHub</a>
+          <a href="https://www.linkedin.com/in/lakan-singh-degavath-b88208165/">LinkedIn</a>
+        </div>
         <span>AI/ML · Software · Systems</span>
       </footer>
     </main>
